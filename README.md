@@ -18,9 +18,9 @@ Je construis des produits qui mettent l'IA au travail, pas des démos. Je les co
 
 ## Projets
 
-<p><a href="https://shway.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shway-dark.svg"><img alt="Shway : automatisation métier pour les PME" src="assets/card-shway-light.svg" width="49.95%"></picture></a><a href="https://github.com/Afouanee/radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-radar-dark.svg"><img alt="Radar : agent LLM construit pour monter en compétence" src="assets/card-radar-light.svg" width="49.95%"></picture></a><a href="https://afouanee.dev/projects/internal-rag-sales-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cafe-creme-dark.svg"><img alt="Café Crème : IA en production et plateformes full stack, stage à Londres" src="assets/card-cafe-creme-light.svg" width="49.95%"></picture></a><a href="https://github.com/Afouanee/Gate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gate-dark.svg"><img alt="Gate : arbres généalogiques collaboratifs" src="assets/card-gate-light.svg" width="49.95%"></picture></a></p>
+<p><a href="https://shway.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shway-dark.svg"><img alt="Shway : automatisation métier pour les PME" src="assets/card-shway-light.svg" width="49.95%"></picture></a><a href="https://github.com/Afouanee/kpi-rh-multi-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kpi-rh-dark.svg"><img alt="KPI RH : système multi-agents LangGraph sur une vraie base SQL, avec un agent vérificateur" src="assets/card-kpi-rh-light.svg" width="49.95%"></picture></a><a href="https://afouanee.dev/projects/internal-rag-sales-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cafe-creme-dark.svg"><img alt="Café Crème : IA en production et plateformes full stack, stage à Londres" src="assets/card-cafe-creme-light.svg" width="49.95%"></picture></a><a href="https://github.com/Afouanee/Gate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gate-dark.svg"><img alt="Gate : arbres généalogiques collaboratifs" src="assets/card-gate-light.svg" width="49.95%"></picture></a></p>
 
-Mais aussi **[Nooza](https://nooza.app)**, le lien en bio qui prend les commandes des artisans qui vendent sur Instagram, conçu et mis en ligne seul, relancé en novembre 2026, et **[Milo](https://afouanee.dev/projects/milo-ai-literacy-kids)**, une école de l'IA pour les 6-16 ans. Tous mes projets sont sur **[afouanee.dev](https://afouanee.dev/#projects)**.
+Mais aussi **[Nooza](https://nooza.app)**, le lien en bio qui prend les commandes des artisans qui vendent sur Instagram, conçu et mis en ligne seul, relancé en novembre 2026, **[Radar](https://github.com/Afouanee/radar)**, un agent LLM construit pour monter en compétence sur la recherche vectorielle et l'évaluation, et **[Milo](https://afouanee.dev/projects/milo-ai-literacy-kids)**, une école de l'IA pour les 6-16 ans. Tous mes projets sont sur **[afouanee.dev](https://afouanee.dev/#projects)**.
 
 ## Parcours
 
@@ -33,7 +33,7 @@ Mais aussi **[Nooza](https://nooza.app)**, le lien en bio qui prend les commande
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Stack : IA et LLM (RAG, agents, LangGraph, MCP, pgvector, RAGAS), full stack (TypeScript, React, Next.js, Node.js, PostgreSQL), ops et données (Python, pytest, Docker, CI/CD, Cloud Run, n8n)" src="assets/stack-light.svg" width="100%">
+  <img alt="Stack : IA et LLM (RAG, multi-agents, LangGraph, MCP, pgvector, RAGAS), full stack (TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL), ops et données (Python, pytest, Docker, CI/CD, Cloud Run, OpenTelemetry, Grafana, n8n)" src="assets/stack-light.svg" width="100%">
 </picture>
 
 ## Activité

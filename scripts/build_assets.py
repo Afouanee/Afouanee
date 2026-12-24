@@ -255,11 +255,11 @@ CARDS = {
         body="Comprendre un processus, le simplifier, puis automatiser seulement ce qui le mérite. L’IA propose, une personne décide.",
         chips=["FastAPI", "Next.js 16", "PostgreSQL", "n8n", "Mistral"],
     ),
-    "radar": dict(
-        label="APPRENTISSAGE · 2026", link="Afouanee/radar ↗", title="Radar", side="right",
-        subtitle="Agent LLM construit pour monter en compétence",
-        body="Recherche vectorielle, agent LangGraph, scores justifiés critère par critère. Déploiement bloqué si l’évaluation chute.",
-        chips=["TypeScript", "LangGraph", "MCP", "pgvector", "Cloud Run"],
+    "kpi-rh": dict(
+        label="BUSINESS CASE · 2026", link="Afouanee/kpi-rh-multi-agents ↗", title="KPI RH", side="right",
+        subtitle="Système multi-agents sur une vraie base SQL",
+        body="Un classeur Excel brut nettoyé puis chargé en SQL. Un orchestrateur LangGraph délègue, un agent vérificateur peut refuser la réponse.",
+        chips=["LangGraph", "PostgreSQL", "FastAPI", "MCP", "OpenTelemetry"],
     ),
     "cafe-creme": dict(
         label="STAGE · LONDRES · 2026", link="afouanee.dev ↗", title="Café Crème", side="left",
@@ -364,9 +364,9 @@ def timeline(theme: str) -> str:
 
 # --------------------------------------------------------------------------- stack
 STACK = [
-    ("IA & LLM", ["RAG", "Agents", "LangGraph", "MCP", "pgvector", "RAGAS", "LLM-as-judge", "Mistral"], 1),
-    ("Full stack", ["TypeScript", "React", "Next.js", "Node.js", "React Native", "PostgreSQL", "Prisma"], 1),
-    ("Ops & données", ["Python", "pytest", "Docker", "CI/CD", "Cloud Run", "n8n", "Neo4j"], 1),
+    ("IA & LLM", ["RAG", "Multi-agents", "LangGraph", "MCP", "pgvector", "RAGAS", "LLM-as-judge", "Mistral"], 1),
+    ("Full stack", ["TypeScript", "React", "Next.js", "Node.js", "FastAPI", "React Native", "PostgreSQL", "Prisma"], 1),
+    ("Ops & données", ["Python", "pytest", "Docker", "CI/CD", "Cloud Run", "OpenTelemetry", "Grafana", "n8n", "Neo4j"], 1),
 ]
 CERTIFICATIONS = [
     ("Certifications", ["Neo4j Certified Professional", "Neo4j Graph Data Science", "Using Neo4j with Python", "TOEIC 855/990", "Certificat Voltaire"], 2),
